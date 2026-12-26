@@ -1,0 +1,16 @@
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.AssemblyInfoInputs.cache
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.AssemblyInfo.cs
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.csproj.CoreCompileInputs.cache
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.sourcelink.json
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\bin\Debug\net8.0\examKashina.exe
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\bin\Debug\net8.0\examKashina.deps.json
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\bin\Debug\net8.0\examKashina.runtimeconfig.json
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\bin\Debug\net8.0\examKashina.dll
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\bin\Debug\net8.0\examKashina.pdb
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.dll
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\refint\examKashina.dll
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.pdb
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\examKashina.genruntimeconfig.cache
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\obj\Debug\net8.0\ref\examKashina.dll
+C:\Users\stu-ipsp123\source\repos\examKashina\examKashina\bin\Debug\net8.0\map.txt
